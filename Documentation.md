@@ -23,4 +23,4 @@
 
 `NitroSync.Meta.GetDiscordAvatarUrl(pPlayer, [optional] size=128) return's URL of player's current discord avatar (.png)`
 
-NitroSync.Meta.IsNitroAdmin(pPlayer) return [bool] if player's usergroup is in the NitroSync admin config
+`NitroSync.Meta.IsNitroAdmin(pPlayer) return [bool] if player's usergroup is in the NitroSync admin config`
