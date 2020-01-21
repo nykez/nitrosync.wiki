@@ -48,3 +48,39 @@
 `NitroSync.Util.IncludeClient([string] filePath)`
 
 `NitroSync.Util.IncludeServer([string] filePath)`
+
+## Utility UI/UX
+
+***
+
+NitroSync.UI.Colors {DARK, DARK_2, DARK_LIGHT, DARK_LIGHT_2, GREY, PURPLE}
+
+NitroSync.UI.GlowMaterial [IMaterial]
+
+NitroSync.UI.GlowMaterial2 [IMaterial]
+
+NitroSync.UI.Gradient [IMaterial]
+
+NitroSync.UI.GradientR [IMaterial]
+
+NitroSync.UI.RandomFlatColor() returns a random flat [color] object
+
+NitroSync.UI.SkinScrollBar([panel] scrollbar) skins the scrollbar to NitroSync color schema
+
+## User Interface API
+
+***
+
+`NitroSync.UI.GetTabs() returns all the tabs setup (Profile, Rewards, Admin...)`
+
+`NitroSync.UI.GetTab([string] table) returns the tab table`
+
+`NitroSync.UI.AddTab([string] name, [string] desc, [number] orderBy, [color] color, [IMaterial] material, [function] callback(mainPanel)`
+
+## Imgur Lib
+
+***
+
+`ImgLib.DownloadImage([string] imgurID, [string] name (optional), fncCallback(panel)`
+
+
