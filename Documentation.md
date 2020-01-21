@@ -24,3 +24,17 @@
 `NitroSync.Meta.GetDiscordAvatarUrl(pPlayer, [optional] size=128) return's URL of player's current discord avatar (.png)`
 
 `NitroSync.Meta.IsNitroAdmin(pPlayer) return [bool] if player's usergroup is in the NitroSync admin config`
+
+## Config
+
+***
+
+`NitroSync.Config.Main.GetCurrencySymbol() return [string] currency symbol (default: "$")`
+
+## Notify
+
+***
+
+`PLAYER:nitroNotify([string] message, [number] length (optional)`
+
+`NitroSync.Notify.MessageAll([string] message, [number] length (optional) sends a message to all players [serverside only]`
