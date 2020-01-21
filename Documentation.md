@@ -83,4 +83,16 @@ NitroSync.UI.SkinScrollBar([panel] scrollbar) skins the scrollbar to NitroSync c
 
 `ImgLib.DownloadImage([string] imgurID, [string] name (optional), fncCallback(panel)`
 
+## NitroSync Permanent Weapons API
 
+***
+
+`NitroSync.PermaWeapons.Database.SavePlayer(pPlayer) saves the player's current PermaWeapon datatable to database`
+
+`NitroSync.PermaWeapons.Database.LoadPlayer(pPlayer) clears player's datatable and memory and loads from database.`
+
+`NitroSync.PermaWeapons.Player.AddPermaWeapon(pPlayer, [string] weapon class (must be valid), [number] time (optional: when to remove the weapon from the datatable)`
+
+`NitroSync.PermaWeapons.Player.RemoveWeapon(pPlayer, [string] weapon class, [bool] savenow=true (optional)) removes a weapon from the datatable and saves it if savenow was passed as false`
+
+`NitroSync.PermaWeapons.Player.GiveAllWeapons(pPlayer) gives the player all their weapons in their datatable`
