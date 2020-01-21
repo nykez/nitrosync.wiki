@@ -38,3 +38,13 @@
 `PLAYER:nitroNotify([string] message, [number] length (optional)`
 
 `NitroSync.Notify.MessageAll([string] message, [number] length (optional) sends a message to all players [serverside only]`
+
+## Utility
+
+***
+
+`NitroSync.Util.IncludeShared([string] filePath)`
+
+`NitroSync.Util.IncludeClient([string] filePath)`
+
+`NitroSync.Util.IncludeServer([string] filePath)`
