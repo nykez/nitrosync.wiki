@@ -47,70 +47,114 @@ NitroSync.Meta.IsNitroAdmin(pPlayer) return [bool] if player's usergroup is in t
 
 ***
 
-`NitroSync.Config.Main.GetCurrencySymbol() return [string] currency symbol (default: "$")`
+```lua
+NitroSync.Config.Main.GetCurrencySymbol() return [string] currency symbol (default: "$")
+```
 
 ## Notify
 
 ***
 
-`PLAYER:nitroNotify([string] message, [number] length (optional)`
+```lua 
+PLAYER:nitroNotify([string] message, [number] length (optional)
+```
 
-`NitroSync.Notify.MessageAll([string] message, [number] length (optional) sends a message to all players [serverside only]`
+```lua 
+NitroSync.Notify.MessageAll([string] message, [number] length (optional) sends a message to all players [serverside only]
+```
 
 ## Utility
 
 ***
 
-`NitroSync.Util.IncludeShared([string] filePath)`
+```lua 
+NitroSync.Util.IncludeShared([string] filePath)
+```
 
-`NitroSync.Util.IncludeClient([string] filePath)`
+```lua 
+NitroSync.Util.IncludeClient([string] filePath)
+```
 
-`NitroSync.Util.IncludeServer([string] filePath)`
+```lua 
+NitroSync.Util.IncludeServer([string] filePath)
+```
 
 ## Utility UI/UX
 
 ***
 
+```lua 
 NitroSync.UI.Colors {DARK, DARK_2, DARK_LIGHT, DARK_LIGHT_2, GREY, PURPLE}
+```
 
+```lua 
 NitroSync.UI.GlowMaterial [IMaterial]
+```
 
+```lua 
 NitroSync.UI.GlowMaterial2 [IMaterial]
+```
 
+```lua 
 NitroSync.UI.Gradient [IMaterial]
+```
 
+```lua 
 NitroSync.UI.GradientR [IMaterial]
+```
 
+```lua 
 NitroSync.UI.RandomFlatColor() returns a random flat [color] object
+```
 
+```lua 
 NitroSync.UI.SkinScrollBar([panel] scrollbar) skins the scrollbar to NitroSync color schema
+```
 
 ## User Interface API
 
 ***
 
-`NitroSync.UI.GetTabs() returns all the tabs setup (Profile, Rewards, Admin...)`
+```lua 
+NitroSync.UI.GetTabs() returns all the tabs setup (Profile, Rewards, Admin...)
+```
 
-`NitroSync.UI.GetTab([string] table) returns the tab table`
+```lua 
+NitroSync.UI.GetTab([string] table) returns the tab table
+```
 
-`NitroSync.UI.AddTab([string] name, [string] desc, [number] orderBy, [color] color, [IMaterial] material, [function] callback(mainPanel)`
+```lua 
+NitroSync.UI.AddTab([string] name, [string] desc, [number] orderBy, [color] color, [IMaterial] material, [function] callback(mainPanel)
+```
 
 ## Imgur Lib
 
 ***
 
-`ImgLib.DownloadImage([string] imgurID, [string] name (optional), fncCallback(panel)`
+```lua 
+ImgLib.DownloadImage([string] imgurID, [string] name (optional), fncCallback(panel)
+```
 
 ## NitroSync Permanent Weapons API
 
 ***
 
-`NitroSync.PermaWeapons.Database.SavePlayer(pPlayer) saves the player's current PermaWeapon datatable to database`
+```lua 
+NitroSync.PermaWeapons.Database.SavePlayer(pPlayer) saves the player's current PermaWeapon datatable to database
+```
 
-`NitroSync.PermaWeapons.Database.LoadPlayer(pPlayer) clears player's datatable and memory and loads from database.`
+```lua 
+NitroSync.PermaWeapons.Database.LoadPlayer(pPlayer) clears player's datatable and memory and loads from database.
+```
+```lua 
+NitroSync.PermaWeapons.Player.AddPermaWeapon(pPlayer, [string] weapon class (must be valid), [number] time (optional: when to remove the weapon from the datatable)
+```
 
-`NitroSync.PermaWeapons.Player.AddPermaWeapon(pPlayer, [string] weapon class (must be valid), [number] time (optional: when to remove the weapon from the datatable)`
+```lua 
+NitroSync.PermaWeapons.Player.RemoveWeapon(pPlayer, [string] weapon class, [bool] savenow=true (optional)) removes a weapon from the datatable and saves it if savenow was passed as false
+```
 
-`NitroSync.PermaWeapons.Player.RemoveWeapon(pPlayer, [string] weapon class, [bool] savenow=true (optional)) removes a weapon from the datatable and saves it if savenow was passed as false`
 
-`NitroSync.PermaWeapons.Player.GiveAllWeapons(pPlayer) gives the player all their weapons in their datatable`
+```lua 
+NitroSync.PermaWeapons.Player.GiveAllWeapons(pPlayer) gives the player all their weapons in their datatable
+```
