@@ -8,3 +8,4 @@ _(At some point these docs will change into its own self-hosting enviroment at h
 * [Challenges Help](https://github.com/nykez/nitrosync/wiki/Challenges-Help)
 * [Challenges Example](https://github.com/nykez/nitrosync/wiki/Challenges-Example)
 * [Documentation](https://github.com/nykez/nitrosync/wiki/Documentation)
+* [Hooks](https://github.com/nykez/nitrosync/wiki/Hooks)
