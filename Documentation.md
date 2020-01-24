@@ -206,3 +206,12 @@ NitroSync.Challenges.Meta.GetRecentCompletedChallenges(pPlayer, intSize) -- intS
 
 returns a table of the newest **INTSIZE** completed challenges
 ```
+
+```lua
+NitroSync.Challenges.Database.LoadPlayer(pPlayer, bNoNetwork) -- dumps player's challenge save table and fetches from database.
+-- can pass false as second argument to not network these changes
+```
+
+```lua
+NitroSync.Challenges.Database.SavePlayer(pPlayer) -- saves the current savetable into the database (json-text)
+```
