@@ -156,5 +156,35 @@ NitroSync.PermaWeapons.Player.RemoveWeapon(pPlayer, [string] weapon class, [bool
 
 
 ```lua 
-NitroSync.PermaWeapons.Player.GiveAllWeapons(pPlayer) gives the player all their weapons in their datatable
+NitroSync.PermaWeapons.Player.GiveAllWeapons(pPlayer) --gives the player all their weapons in their datatable
+```
+
+## Challenges API
+
+***
+```lua
+NitroSync.Challenges.AddChallenge(tblChallenge)
+```
+
+```lua
+NitroSync.Challenges.GetChallenge(string uniqueID) --return challenge table or false
+```
+```lua
+NitroSync.Challenges.GetChallengeMeta(string uniqueID) --return challenge's meta table (rewards) or {}
+```
+
+```lua
+NitroSync.Challenges.GetAllChallenges() --returns table of all challenges
+```
+
+```lua
+NitroSync.Challenges.GetAllDailyChallenges() --returns all daily challenges
+```
+
+```lua
+NitroSync.Challenges.GetAllChallengesCategory() --returns challenges sorted by their category (deprecated)
+```
+
+```lua
+ NitroSync.Challenges.LoadAllChanges() --loads all challenges into memory (replacing any that exist beforehand)
 ```
