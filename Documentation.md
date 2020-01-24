@@ -188,3 +188,21 @@ NitroSync.Challenges.GetAllChallengesCategory() --returns challenges sorted by t
 ```lua
  NitroSync.Challenges.LoadAllChanges() --loads all challenges into memory (replacing any that exist beforehand)
 ```
+
+```lua
+NitroSync.Challenges.isLoaded -- true/false if challenges have been through the full initial loading process.
+```
+
+## Challenges Player API
+
+***
+
+```lua
+NitroSync.Challenges.Meta.GetCompletedChallenges(pPlayer) -- returns table of completed challenges or {}
+```
+
+```lua
+NitroSync.Challenges.Meta.GetRecentCompletedChallenges(pPlayer, intSize) -- intSize: index count. Amount of indexes to fetch off the top
+
+returns a table of the newest **INTSIZE** completed challenges
+```
