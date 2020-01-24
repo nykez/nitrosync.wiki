@@ -18,7 +18,7 @@ function DatabaseConnected -- hook called when database has been connected
 function DatabaseConnectionFailed(reason) -- hook called when database failed to connect -> string errorReason
 ```
 
-``lua
+```lua
 function NitroSync.PlayerStartedBoosting(player pPlayer, number (unix) TimeBoosted [this is discord timestamp) -- hook called when player started boosting server
 ```
 
