@@ -1,4 +1,4 @@
-# A list of Reward functions to be called in the Challenge table.
+## This page is a collection of rewards, and the API functions to use them.
 
 ## Examples
 
