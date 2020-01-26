@@ -21,8 +21,8 @@ NitroSyncReward:AddPermaWeapon(strWeapon -- weapon class)
 **Serverguard Rank**
 ```lua
 NitroSyncReward:ServerguardRank(string strRankUnique)
-***
 ```
+***
 **xAdmin Rank**
 ```lua
 NitroSyncReward:xAdminRank(strRankUnique)
