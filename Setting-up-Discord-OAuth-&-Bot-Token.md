@@ -36,44 +36,44 @@ Things are gonna get a bit tricky here. But if you follow this guide step by ste
 
 Navigate to https://discordapp.com/developers/applications/ (Sign in if it asks you)
 
-    2. In the top right corn of this page click "New Application"
+In the top right corn of this page click "New Application"
 
-    3. A modal will pop up. Give your application a nice name.
+A modal will pop up. Give your application a nice name.
     
-    4. After creating you will be brought to a new page of your newly created application. Yay!
+After creating you will be brought to a new page of your newly created application. Yay!
 
-    ** Note ** 
-        On this page you must create a redirect URL for the application to work properly.
-        This is recommended to just redirect to your website.
+** Note ** 
+On this page you must create a redirect URL for the application to work properly.
+This is recommended to just redirect to your website.
 
-        ![](https://i.imgur.com/YPeCQYm.png)
+![](https://i.imgur.com/YPeCQYm.png)
 
-        Click Add Redirect ->
+Click Add Redirect ->
 
-        Now enter your redirect url and click Save Changes (this box will popup after you enter the url.)
+Now enter your redirect url and click Save Changes (this box will popup after you enter the url.)
 
-        ![](https://i.imgur.com/p2IDtM6.png)
+![](https://i.imgur.com/p2IDtM6.png)
 
-        ** Now last thing **
+** Now last thing **
 
-        Add this URL to the list
+Add this URL to the list
 
-        Click the drop down (Under OAuth2 URL Generator) and add your redirect then click save
+Click the drop down (Under OAuth2 URL Generator) and add your redirect then click save
 
-        ![](https://i.imgur.com/3fGzbcq.png)
+![](https://i.imgur.com/3fGzbcq.png)
 
 
-    5. Next: On the left-side nav bar click "Bot"
+5. Next: On the left-side nav bar click "Bot"
 
-    6. Now on this page, click (right-side) Add Bot
+6. Now on this page, click (right-side) Add Bot
 
-    7. Congrats you just created a bot!
+7. Congrats you just created a bot!
 
-    8. Give the bot a nice name, a nice avatar because this will be added to your server.
+8. Give the bot a nice name, a nice avatar because this will be added to your server.
 
-    9. Now invite the bot to your server using the link below. **REPLACE _CLIENTID_ WITH THE APPLICATION CLIENT ID FOUND**
-        **IN THE APPLICATION TAB.**
+9. Now invite the bot to your server using the link below. **REPLACE _CLIENTID_ WITH THE APPLICATION CLIENT ID FOUND**
+**IN THE APPLICATION TAB.**
 
-        ![](https://i.imgur.com/9upiA2U.png)
+![](https://i.imgur.com/9upiA2U.png)
 
-        https://discordapp.com/api/oauth2/authorize?client_id=_CLIENTID_&permissions=8&response_type=code&scope=bot%20identify%20connections%20guilds%20rpc
+`https://discordapp.com/api/oauth2/authorize?client_id=_CLIENTID_&permissions=8&response_type=code&scope=bot%20identify%20connections%20guilds%20rpc`
