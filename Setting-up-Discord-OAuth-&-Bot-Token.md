@@ -76,4 +76,23 @@ Click the drop down (Under OAuth2 URL Generator) and add your redirect then clic
 
 ![](https://i.imgur.com/9upiA2U.png)
 
+10. Copy and ClientID to the file nitro_sync/lua/nitro_sync/discord_config.lua
+
+`Example: NitroSync.Config.Discord.ClientID = "737027172a1200000"`
+
+11. **Reveal the secret code. Copy that code.**
+
+12. Copy and Secret to the file nitro_sync/lua/nitro_sync/discord_config_secured.lua
+Paste the value into `NitroSync.Config.Discord.ClientSecret`
+
+Example: `NitroSync.Config.Discord.ClientSecret = "asjdhasdbjhbj12723t21notasectet123"`
+
+## Final Step
+
+Enter this URL (while signed in) and replace _CLIENT_ID with the clientID we had earlier copied. It will then ask you to pick a server to invite this Bot to. Pick whatever server you plan on using.
+
 `https://discordapp.com/api/oauth2/authorize?client_id=_CLIENTID_&permissions=8&response_type=code&scope=bot%20identify%20connections%20guilds%20rpc`
+
+![](https://i.imgur.com/5YLYTh1.png)
+
+Done :)
