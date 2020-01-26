@@ -6,7 +6,7 @@ _(At some point these docs will change into its own self-hosting environment at 
 
 * [Installation](https://github.com/nykez/nitrosync/wiki/Installation)
 * [Reward Types](https://github.com/nykez/nitrosync/wiki/Reward-Types)
-* [Challenges Help](https://github.com/nykez/nitrosync/wiki/Challenges-Help)
+* [Challenges Help](https://github.com/nykez/nitrosync/wiki/Setting-up-Challenges)
 * [Challenges Example](https://github.com/nykez/nitrosync/wiki/Challenges-Example)
 * [Documentation](https://github.com/nykez/nitrosync/wiki/Documentation)
 * [Hooks](https://github.com/nykez/nitrosync/wiki/Hooks)
