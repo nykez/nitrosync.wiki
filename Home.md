@@ -1,4 +1,4 @@
-Welcome to the nitrosync developer wiki!
+Welcome to the **NitroSync** help center & developer wiki.
 
 _(At some point these docs will change into its own self-hosting environment at https://conduit-studios.com/)_
 
