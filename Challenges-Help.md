@@ -1,1 +1,0 @@
-This page helps players figure out how to make challenges.
