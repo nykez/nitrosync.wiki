@@ -34,7 +34,7 @@ Example: `NitroSync.Config.Discord.InviteLink = "https://discord.gg/jg96mKk"`
 
 Things are gonna get a bit tricky here. But if you follow this guide step by step then you won't have any issues and you will be done :)
 
-    1. Navigate to https://discordapp.com/developers/applications/ (Sign in if it asks you)
+Navigate to https://discordapp.com/developers/applications/ (Sign in if it asks you)
 
     2. In the top right corn of this page click "New Application"
 
