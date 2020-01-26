@@ -44,3 +44,33 @@ You get the gist I hope by now.
 
 `CHALLENGE.Icon` - this is the icon shown in the menu. This can be a [ImgurIDs](https://github.com/nykez/nitrosync/wiki/Using-Imgur) or IMaterials. I will show you a example of both.
 
+`CHALLENGE.Icon = "6j9KpBa"` - using ImgurID (clients will automatically download the image when they open the menu).
+
+`CHALLENGE.Icon = Material( "vgui/wave.png", "noclamp smooth" )` - using [IMaterial](https://wiki.garrysmod.com/page/Global/Material)
+
+***
+
+`CHALLENGE.Rewards` - this is how you setup rewards to give to the players. I have designed this process to be as simple as possible with literally doing it for you. Let's begin.
+
+To start a new rewards table you do it like this:
+
+`CHALLENGE.Rewards = NitroSync.Reward()`
+You must have this or the rewards metatable will not be created and you cannot go further with this guide.
+
+Next you can add some rewards functions from this list: [Big list of ever changing rewards](https://github.com/nykez/nitrosync/wiki/Reward-Types)
+
+So if we wanted to add some DarkRP cash & a weapon to a reward it would look like this
+
+`CHALLENGE.Rewards = NitroSync.Reward():AddDarkRPCash(5000):AddWeapon("weapon_rpg")`
+
+[You can view this guide for more help and info on the rewards system.](https://github.com/nykez/nitrosync/wiki/Reward-Types)
+
+***
+
+## THE FINAL AND MOST IMPORTANT PART
+
+`NitroSync.Challenges.AddChallenge(CHALLENGE)`
+
+_**You must have this or the challenge won't be added to the database for players to use. DON'T FORGET THIS!**_
+
+
