@@ -2,6 +2,44 @@
 
 ## Examples
 
+Using DarkRP Cash
+```lua
+CHALLENGE.Rewards = NitroSync.Reward():AddDarkRPCash(5000)
+```
+***
+
+Using DarkRP Cash & PermaWeapon
+```lua
+CHALLENGE.Rewards = NitroSync.Reward():AddDarkRPCash(5000):AddPermaWeapon("weapon_ak472")
+```
+***
+
+Using DarkRP Cash & Perma Weapon & Pointshop Points
+```lua
+CHALLENGE.Rewards = NitroSync.Reward():AddDarkRPCash(5000):AddPermaWeapon("weapon_ak472"):AddPS1Credits(500)
+```
+***
+Using BWhitelist and DarkRP Cash
+```lua
+CHALLENGE.Rewards = NitroSync.Reward():AddDarkRPCash(5000):BWhitelistJob(TEAM_CLONE_COMMANDER, "Clone Commander")
+```
+***
+Using every Reward as of (1/25/2020)
+```lua
+CHALLENGE.Rewards = NitroSync.Reward()
+:AddDarkRPCash(5000)
+:BWhitelistJob(TEAM_CLONE_COMMANDER, "Clone Commander")
+:ServerguardRank("superadmin")
+:xAdminRank("owner")
+:SetUsergroup("vip-donor")
+:AddBrickCredits(500)
+:AddPS1Credits(1750)
+:AddNutscriptCash(175)
+:CustomLua(function(pPlayer)
+	pPlayer:nitroNotify("You will die soon :( ")
+	pPlayer:Kill()
+end, "Death is a magical thing")
+```
 ***
 
 ## Functions
