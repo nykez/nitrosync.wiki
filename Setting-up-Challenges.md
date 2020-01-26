@@ -17,6 +17,7 @@ CHALLENGE.Rewards = NitroSync.Reward():AddPermaWeapon("weapon_ak472")
 NitroSync.Challenges.AddChallenge(CHALLENGE)
 ```
 Most of this is self-exploratory but I will go through it all for you :)
+***
 
 `CHALLENGE.Unique` - this is the unique ID given to the challenge. This is saved into the database, and used as a way to identify the challenge. If you change this ID after players have claim it nothing bad will happen, **but they will lose their progress or rewards! **
 
