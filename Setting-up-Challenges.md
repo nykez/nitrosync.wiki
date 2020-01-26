@@ -20,7 +20,11 @@ Most of this is self-exploratory but I will go through it all for you :)
 
 `CHALLENGE.Unique` - this is the unique ID given to the challenge. This is saved into the database, and used as a way to identify the challenge. If you change this ID after players have claim it nothing bad will happen, **but they will lose their progress or rewards! **
 
+***
+
 `CHALLENGE.Name` - this is the name that is shown in various parts of the UI and UX. Give it a nice meaningful name!
+
+***
 
 `CHALLENGE.Description` - this is the description shown in the menu. _It's a good idea to explain how to earn this reward and the time need._
 
