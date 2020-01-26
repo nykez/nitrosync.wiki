@@ -27,7 +27,8 @@ Most of this is self-exploratory but I will go through it all for you :)
 
 ***
 
-`CHALLENGE.Description` - this is the description shown in the menu. _It's a good idea to explain how to earn this reward and the time need._
+`CHALLENGE.Description` - this is the description shown in the menu. _It's a good idea to explain how to earn this reward and the time need.
+***
 
 `CHALLENGE.TimeRequired` - this is the unix timestamp (seconds) needed to claim the reward. I`t's much easier to do this in days (86400) is one day so 86400*7 = 7 days (quick maths)`. You can change this to whatever timestamp you want, but I recommend keeping it in days per days for easily use.
 
@@ -39,6 +40,7 @@ Most of this is self-exploratory but I will go through it all for you :)
 
 You get the gist I hope by now.
 ```
+***
 
 `CHALLENGE.Icon` - this is the icon shown in the menu. This can be a [ImgurIDs](https://github.com/nykez/nitrosync/wiki/Using-Imgur) or IMaterials. I will show you a example of both.
 
