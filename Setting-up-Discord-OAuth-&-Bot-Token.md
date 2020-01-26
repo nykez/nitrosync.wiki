@@ -71,8 +71,7 @@ Click the drop down (Under OAuth2 URL Generator) and add your redirect then clic
 
 8. Give the bot a nice name, a nice avatar because this will be added to your server.
 
-9. Now invite the bot to your server using the link below. **REPLACE _CLIENTID_ WITH THE APPLICATION CLIENT ID FOUND**
-**IN THE APPLICATION TAB.**
+9. Next:
 
 ![](https://i.imgur.com/9upiA2U.png)
 
