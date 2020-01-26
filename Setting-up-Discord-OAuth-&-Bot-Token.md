@@ -8,9 +8,9 @@ Getting your GuildID is very simple. (Screenshot below)
 
 ![](https://i.imgur.com/nYjAtqE.png)
 
-Now it's copied to the clipboard navigate to _nitro_sync/lua/nitro_sync/configs/discord_config.lua_
-Open the file
-Scroll to the bottom until you see `NitroSync.Config.Discord.GuildID`
-Paste your value in.
+1. Now it's copied to the clipboard navigate to _nitro_sync/lua/nitro_sync/configs/discord_config.lua_
+2. Open the file
+3. Scroll to the bottom until you see `NitroSync.Config.Discord.GuildID`
+4. Paste your value in.
 
 Example: `NitroSync.Config.Discord.GuildID = "8837203712"`
