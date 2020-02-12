@@ -61,6 +61,12 @@ NitroSyncReward:AddPermaWeapon(strWeapon -- weapon class)
 NitroSyncReward:ServerguardRank(string strRankUnique)
 ```
 ***
+***
+**SantosRP Item**
+```lua
+NitroSyncReward:AddSantosItem(string strItem, int intAmount)
+```
+***
 **xAdmin Rank**
 ```lua
 NitroSyncReward:xAdminRank(strRankUnique)
