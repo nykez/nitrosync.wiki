@@ -1,4 +1,8 @@
- # Notice: (12/8/2021): Your bot must have SERVER MEMBER INTENT **ENABLED**. Example: https://i.imgur.com/mJ8QaNv.png
+##   **Notice**: (12/8/2021): Your bot must have SERVER MEMBER INTENT **ENABLED**. Example: https://i.imgur.com/mJ8QaNv.png
+
+
+***
+
 
 ## This is the most important part of installing the script. Failure to do this properly will result in the script not working properly. Please follow all parts of the guide thoroughly and do not skip!
 
