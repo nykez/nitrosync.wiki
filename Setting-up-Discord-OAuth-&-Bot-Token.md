@@ -1,4 +1,4 @@
-##   **Notice**: (12/8/2021): Your bot must have SERVER MEMBER INTENT **ENABLED**. Example: https://i.imgur.com/mJ8QaNv.png
+##   **Notice**: _(12/8/2021)_: Your bot must have SERVER MEMBER INTENT *`*ENABLED**`. Example: https://i.imgur.com/mJ8QaNv.png
 
 
 ***
